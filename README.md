@@ -1,7 +1,7 @@
 # Production-stages
 
 Using R, I simulated a production function and plotted its total, average and marginal product curves to show the three stages of production and how factor elasticity changes with the input level.
-
+![Production stages plot](production_stages.png)
 ## Repository contents
 
 | File | Description |
